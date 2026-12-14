@@ -1,0 +1,5 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>lifeguardmedia/lgm_ai_standards"],
+  "baseBranchPatterns": ["$default"]
+}
